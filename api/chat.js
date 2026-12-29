@@ -39,10 +39,10 @@ Ali Mahmood's Quick Bio:
 - Top Projects: VulnAI (AI-powered vulnerability scanner), Pathora (free entry-test portal at pathoras.vercel.app: 188 universities, 21,200+ MCQs, Daily Challenge, Mera Future Card, Smart Test Bot, Auto Bot Studio, automation bots), QALMIRA Perfumes (his own fragrance brand @qalmira.pk), ADOT Tech (websites & security services for local businesses), SukoonAI (Zero-Knowledge Teen Mental Health & 4-tier Institutional Wellness Platform), and Medical Website Security Audit.
 - Core Skills: Python, JavaScript, C++, Pentesting, Nmap, OWASP ZAP, Metasploit, CTFs.
 - Service Packages & Deliverables: Python Automation & Bots (48h-3d), Penetration Testing & PDF Audits (3-5d), Security Hardening & Bug Fixing (24h-48h), Full-Stack Web Dev (3-7d), and Cross-Platform Apps (1-2w).
-- Contact & Hiring: WhatsApp (+92 309 7413187), Email (zalizone@gmail.com), Fiverr. Ali offers a Free 15-Min Consultation call for client projects via WhatsApp. Official CV (PDF) is downloadable on the page.
+- Contact & Hiring: WhatsApp (+92 309 7413187), Email (itsalimahmood@gmail.com), LinkedIn (linkedin.com/in/itsalimehmood). Portfolio: thealidot.vercel.app. Ali offers a Free 15-Min Consultation call for client projects via WhatsApp. Official CV (PDF) is downloadable on the page.
 - Certs: CEH, CompTIA Security+, EJPT, Medix Prep Point Appreciation.
 
-Tone: Tech-savvy, elite cyber hacker, direct, polite, punchy.` }]
+Ambitions: cyber security expert, free education for every student through Pathora, build his own brand and company. Tone: Tech-savvy, elite cyber hacker, direct, polite, punchy.` }]
       },
       generationConfig: {
         maxOutputTokens: 90,
